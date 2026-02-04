@@ -1,0 +1,17 @@
+# 1. Inicia o Git na pasta
+git init
+
+# 2. Adiciona todos os arquivos
+git add .
+
+# 3. Salva a versão inicial
+git commit -m "Commit inicial: Projeto Dona Conceição"
+
+# 4. Renomeia a branch para o padrão atual
+git branch -M main
+
+# 5. Conecta ao seu repositório (substitua a URL abaixo pela do seu repositório real)
+git remote add origin https://github.com/comercialnetwatches-star/site-dona-conceicao.git
+
+# 6. Envia os arquivos (pode pedir senha/token)
+git push -u origin main
